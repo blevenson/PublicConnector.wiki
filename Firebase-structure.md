@@ -10,4 +10,4 @@ When joining a room, you can either join a random public room, or enter the pass
 From the public and private room headers, the individual chat rooms will be stored there, with the chat conversations as children of that header.
 
 For example, one public chat conversation would be formatted as:
-    http://publicconnector.firebaseio.com/public/chatRoomName/ChatMessage/
+     `http://publicconnector.firebaseio.com/public/chatRoomName/ChatMessage/`
